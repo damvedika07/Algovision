@@ -10,7 +10,7 @@ import AlgorithmPage from "./pages/AlgorithmPage.jsx";
 
 function App() {
   return (
-    <BrowserRouter basename="/Algovision">
+    <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/sorting" element={<Sorting />} />
