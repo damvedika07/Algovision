@@ -409,3 +409,16 @@ body {
   height: auto;
   display: block;
 }
+
+.footer {
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 50px;
+  color: #888;
+  font-size: 14px;
+  border-top: 1px solid #ddd;
+}
+
+.footer p {
+  margin: 6px 0;
+}

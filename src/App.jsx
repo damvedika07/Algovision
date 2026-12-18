@@ -11,6 +11,7 @@ import AlgorithmPage from "./pages/AlgorithmPage.jsx";
 function App() {
   return (
     <BrowserRouter>
+
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/sorting" element={<Sorting />} />
