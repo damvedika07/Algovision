@@ -6,7 +6,7 @@ import Sorting from "./pages/sorting.jsx";
 import Searching from "./pages/searching.jsx";
 import Trees from "./pages/trees.jsx";
 import Graphs from "./pages/graphs.jsx";
-import AlgorithmPage from "./pages/Algorithmpage.jsx";
+import AlgorithmPage from "./pages/AlgorithmPage.jsx";
 
 function App() {
   return (

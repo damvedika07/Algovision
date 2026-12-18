@@ -1,5 +1,7 @@
 
 import { useParams, Link } from "react-router-dom";
+import { useState } from "react";
+import { explainAlgorithm } from "../services/gemini.js";
 
 import BubbleSortVisualizer from "../components/BubbleSortVisualizer.jsx";
 import SelectionSortVisualizer from "../components/SelectionSortVisualizer.jsx";
@@ -15,10 +17,30 @@ import GraphVisualizer from "../components/GraphVisualizer.jsx";
 function AlgorithmPage() {
   const { slug } = useParams();
 
+  const [explanation, setExplanation] = useState("");
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
+
   const name = slug
     .split("-")
     .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
     .join(" ");
+
+  const handleExplain = async () => {
+    setLoading(true);
+    setError("");
+    setExplanation("");
+
+    try {
+      const result = await explainAlgorithm(name);
+      setExplanation(result);
+    } catch (err) {
+      console.error(err);
+      setError("Unable to generate explanation. Please try again.");
+    } finally {
+      setLoading(false);
+    }
+  };
 
   const supportedAlgorithms = [
     "bubble-sort", "selection-sort", "insertion-sort",
@@ -84,6 +106,30 @@ function AlgorithmPage() {
             Interactive visualization coming soon.
           </p>
         </main>
+      )}
+
+      {supportedAlgorithms.includes(slug) && (
+        <section className="home-content ai-explainer">
+          <h2>AI Algorithm Explainer</h2>
+          <p>Understand {name} with an AI-generated explanation.</p>
+
+          <button
+            className="explore-btn"
+            onClick={handleExplain}
+            disabled={loading}
+          >
+            {loading ? "Generating..." : "Explain with AI"}
+          </button>
+
+          {error && <p className="ai-error">{error}</p>}
+
+          {explanation && (
+            <div className="ai-explanation">
+              <h3>{name} Explained by Gemini</h3>
+              <p style={{ whiteSpace: "pre-wrap" }}>{explanation}</p>
+            </div>
+          )}
+        </section>
       )}
 
       <div className="home-content" style={{ marginTop: "30px" }}>
