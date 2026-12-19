@@ -1,16 +1,60 @@
-# React + Vite
+# AlgoVision – Interactive Algorithm Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AlgoVision is an interactive web-based platform designed to help students understand Data Structures and Algorithms through visual demonstrations and AI-powered explanations.
 
-Currently, two official plugins are available:
+It provides an easy way to explore algorithms, understand their working steps, and learn their time and space complexities.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- **Sorting Algorithms:** Explore sorting techniques through interactive visualizations.
+- **Searching Algorithms:** Understand how searching algorithms work step by step.
+- **Tree Algorithms:** Visualize tree data structures and their operations.
+- **Graph Algorithms:** Explore graph traversal and shortest-path algorithms.
+- **AI-Powered Explanations:** Generate simple explanations of algorithms using the Gemini API.
+- **Complexity Analysis:** Learn about time and space complexity.
+- **Interactive Learning:** Understand algorithm execution through visual demonstrations.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Google Gemini API
+- Node.js
+- Vercel
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🤖 AI-Powered Algorithm Explanation
+
+AlgoVision integrates the Google Gemini API to provide beginner-friendly explanations of algorithms.
+
+Users can click the **Explain with AI** button to generate:
+
+- Algorithm introduction
+- Working procedure
+- Simple example
+- Time complexity
+- Space complexity
+
+The Gemini API is accessed through a server-side Vercel function to keep the API key private.
+
+## 🌐 Deployment
+
+The project is deployed using Vercel.
+
+**Live Website:** https://algovision-eight.vercel.app/
+
+## 🎯 Project Objective
+
+The main objective of AlgoVision is to make learning Data Structures and Algorithms easier, more interactive, and more accessible by combining algorithm visualization with AI-powered learning assistance.
+
+## 👩‍💻 Developed By
+
+**Vedika Damkondwar**
+
+Designed and developed as an interactive learning platform for Data Structures and Algorithms.
+
+---
+
+⭐ If you find AlgoVision useful, consider giving this repository a star!
